@@ -1,0 +1,178 @@
+{
+ "mean": 72.39097516656572,
+ "ci_t": [
+  72.2800306421465,
+  72.50191969098495
+ ],
+ "ci_b": [
+  72.28192761962447,
+  72.50635978195034
+ ],
+ "r2": 0.5552066998850731,
+ "adj_r2": 0.5533804500214625,
+ "rmse": 3.0736227596120207,
+ "n": 6604,
+ "corr": {
+  "Attendance": 0.514,
+  "Hours_Studied": 0.373,
+  "Previous_Scores": 0.158,
+  "Tutoring_Sessions": 0.13,
+  "Physical_Activity": 0.049,
+  "Sleep_Hours": -0.005
+ },
+ "ttests": [
+  {
+   "factor": "Internet_Access",
+   "mean_diff": 0.91,
+   "p_holm": 0.0002,
+   "cohens_d": 0.199,
+   "decision": "Reject H0"
+  },
+  {
+   "factor": "Extracurricular_Activities",
+   "mean_diff": 0.48,
+   "p_holm": 0.0002,
+   "cohens_d": 0.1044,
+   "decision": "Reject H0"
+  },
+  {
+   "factor": "Learning_Disabilities",
+   "mean_diff": 0.62,
+   "p_holm": 0.0018,
+   "cohens_d": 0.1343,
+   "decision": "Reject H0"
+  },
+  {
+   "factor": "Gender",
+   "mean_diff": -0.1,
+   "p_holm": 0.7907,
+   "cohens_d": -0.0212,
+   "decision": "Fail to reject H0"
+  },
+  {
+   "factor": "School_Type",
+   "mean_diff": 0.07,
+   "p_holm": 0.7907,
+   "cohens_d": 0.0159,
+   "decision": "Fail to reject H0"
+  }
+ ],
+ "anova": [
+  {
+   "factor": "Access_to_Resources",
+   "F": 70.1526,
+   "p_anova": 0.0,
+   "eta_squared": 0.0208
+  },
+  {
+   "factor": "Parental_Involvement",
+   "F": 68.6509,
+   "p_anova": 0.0,
+   "eta_squared": 0.0204
+  },
+  {
+   "factor": "Peer_Influence",
+   "F": 39.0154,
+   "p_anova": 0.0,
+   "eta_squared": 0.0117
+  },
+  {
+   "factor": "Parental_Education_Level",
+   "F": 33.6285,
+   "p_anova": 0.0,
+   "eta_squared": 0.0101
+  },
+  {
+   "factor": "Teacher_Quality",
+   "F": 30.1219,
+   "p_anova": 0.0,
+   "eta_squared": 0.009
+  },
+  {
+   "factor": "Family_Income",
+   "F": 27.804,
+   "p_anova": 0.0,
+   "eta_squared": 0.0084
+  },
+  {
+   "factor": "Distance_from_Home",
+   "F": 20.0174,
+   "p_anova": 0.0,
+   "eta_squared": 0.006
+  },
+  {
+   "factor": "Motivation_Level",
+   "F": 12.4438,
+   "p_anova": 0.0,
+   "eta_squared": 0.0038
+  }
+ ],
+ "chi2": [
+  9.531054788282587,
+  0.008518394506163979,
+  0.037989795061479766
+ ],
+ "motivation_rate": {
+  "Low": 27.3,
+  "Medium": 29.2,
+  "High": 32.4
+ },
+ "scenarios": [
+  {
+   "intervention": "Raise attendance by 10 percentage points",
+   "expected_gain_points": 2.07
+  },
+  {
+   "intervention": "Parental involvement Low \u2192 High",
+   "expected_gain_points": 2.04
+  },
+  {
+   "intervention": "Access to resources Low \u2192 High",
+   "expected_gain_points": 1.83
+  },
+  {
+   "intervention": "Move peer influence Negative \u2192 Positive",
+   "expected_gain_points": 1.54
+  },
+  {
+   "intervention": "Study 5 more hours per week",
+   "expected_gain_points": 1.46
+  },
+  {
+   "intervention": "Add 2 tutoring sessions per month",
+   "expected_gain_points": 0.99
+  },
+  {
+   "intervention": "Provide home internet",
+   "expected_gain_points": 0.9
+  },
+  {
+   "intervention": "Sleep 1 more hour",
+   "expected_gain_points": -0.01
+  }
+ ],
+ "power": [
+  {
+   "target_gain_points": 0.5,
+   "cohens_d": 0.109,
+   "students_per_group": 1047
+  },
+  {
+   "target_gain_points": 1.0,
+   "cohens_d": 0.217,
+   "students_per_group": 263
+  },
+  {
+   "target_gain_points": 1.5,
+   "cohens_d": 0.326,
+   "students_per_group": 117
+  },
+  {
+   "target_gain_points": 2.0,
+   "cohens_d": 0.435,
+   "students_per_group": 67
+  }
+ ],
+ "skew": 1.0762687315859876,
+ "cleaned_rows": 6604
+}
